@@ -64,6 +64,3 @@ jupyter notebook
 - Python 3
 - Jupyter Notebook o JupyterLab
 
-## Objetivo
-
-Este repo sirve como práctica básica para familiarizarse con herramientas comunes de análisis de datos antes de pasar a ejercicios de limpieza, transformación y visualización más completos.
